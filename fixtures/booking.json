@@ -1,0 +1,38 @@
+[
+  {
+    "id": "BA1",
+    "campaign": "CA-1",
+    "travelerKey": "per-syn7",
+    "sponsor": "agency-11",
+    "groupNo": "G20",
+    "confirmedAt": "2026-12-04T10:00+08:00",
+    "startDay": "2026-12-05",
+    "endDay": "2026-12-07",
+    "consent": "CX-7",
+    "originCity": "北区"
+  },
+  {
+    "id": "BA2",
+    "campaign": "CA-1",
+    "travelerKey": "per-syn7",
+    "sponsor": "agency-12",
+    "groupNo": "G30",
+    "confirmedAt": "2026-12-04T10:20+08:00",
+    "startDay": "2026-12-05",
+    "endDay": "2026-12-07",
+    "consent": "CX-9",
+    "originCity": "北区"
+  },
+  {
+    "id": "BA3",
+    "campaign": "CA-2",
+    "travelerKey": "per-syn7",
+    "sponsor": "agency-12",
+    "groupNo": "G31",
+    "confirmedAt": "2026-12-11T13:00+08:00",
+    "startDay": "2026-12-11",
+    "endDay": "2026-12-13",
+    "consent": "CX-11",
+    "originCity": "南区"
+  }
+]

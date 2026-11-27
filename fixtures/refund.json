@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ST-6",
+    "settleRef": "award-32",
+    "campaign": "CA-1",
+    "groupNo": "G20",
+    "confirmedCents": 24000,
+    "reasons": []
+  },
+  {
+    "id": "ST-8",
+    "settleRef": "award-32",
+    "campaign": "CA-1",
+    "groupNo": "G20",
+    "confirmedCents": 0,
+    "reasons": [
+      "待核查实际旅宿"
+    ]
+  }
+]

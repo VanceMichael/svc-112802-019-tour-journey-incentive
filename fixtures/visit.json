@@ -1,0 +1,52 @@
+[
+  {
+    "id": "VI-1",
+    "travelerKey": "per-syn7",
+    "groupNo": "G20",
+    "place": "heritage",
+    "occurredAt": "2026-12-05T18:00+08:00",
+    "state": "核验"
+  },
+  {
+    "id": "VI-2",
+    "travelerKey": "per-syn7",
+    "groupNo": "G30",
+    "place": "ridge",
+    "occurredAt": "2026-12-06T11:00+08:00",
+    "state": "核验"
+  },
+  {
+    "id": "VI-3",
+    "travelerKey": "per-syn7",
+    "groupNo": "G30",
+    "place": "ridge",
+    "occurredAt": "2026-12-06T11:00+08:00",
+    "state": "撤销",
+    "corrects": "VI-2"
+  },
+  {
+    "id": "VI-4",
+    "travelerKey": "per-syn7",
+    "groupNo": "G20",
+    "place": "overnight",
+    "occurredAt": "2026-12-05T22:00+08:00",
+    "state": "核验"
+  },
+  {
+    "id": "VI-5",
+    "travelerKey": "per-syn7",
+    "groupNo": "G20",
+    "place": "overnight",
+    "occurredAt": "2026-12-06T22:00+08:00",
+    "state": "核验"
+  },
+  {
+    "id": "VI-6",
+    "travelerKey": "per-syn7",
+    "groupNo": "G20",
+    "place": "overnight",
+    "occurredAt": "2026-12-06T22:00+08:00",
+    "state": "撤销",
+    "corrects": "VI-5"
+  }
+]

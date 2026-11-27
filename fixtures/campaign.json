@@ -1,0 +1,24 @@
+[
+  {
+    "id": "CA-1",
+    "originCity": "北区",
+    "overnights": 2,
+    "checkpoints": [
+      "heritage",
+      "ridge"
+    ],
+    "rateCents": 24000,
+    "maxCents": 390000
+  },
+  {
+    "id": "CA-2",
+    "originCity": "南区",
+    "overnights": 1,
+    "checkpoints": [
+      "heritage",
+      "city"
+    ],
+    "rateCents": 17000,
+    "maxCents": 240000
+  }
+]
