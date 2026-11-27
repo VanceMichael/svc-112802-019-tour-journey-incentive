@@ -48,5 +48,13 @@
     "occurredAt": "2026-12-06T22:00+08:00",
     "state": "撤销",
     "corrects": "VI-5"
+  },
+  {
+    "id": "VI-7",
+    "travelerKey": "per-syn7",
+    "groupNo": "G20",
+    "place": "ridge",
+    "occurredAt": "2026-12-06T14:00+08:00",
+    "state": "核验"
   }
 ]
