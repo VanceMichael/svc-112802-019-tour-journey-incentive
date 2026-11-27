@@ -47,7 +47,8 @@
     "place": "overnight",
     "occurredAt": "2026-12-06T22:00+08:00",
     "state": "撤销",
-    "corrects": "VI-5"
+    "corrects": "VI-5",
+    "reportedAt": "2026-12-08T09:30:00+08:00"
   },
   {
     "id": "VI-7",

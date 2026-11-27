@@ -20,5 +20,16 @@
     ],
     "rateCents": 17000,
     "maxCents": 240000
+  },
+  {
+    "id": "CA-3",
+    "originCity": "北区",
+    "overnights": 1,
+    "checkpoints": [
+      "heritage",
+      "ridge"
+    ],
+    "rateCents": 21000,
+    "maxCents": 45000
   }
 ]

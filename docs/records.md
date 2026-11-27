@@ -7,6 +7,7 @@
 | 文件 | 字段说明 |
 | --- | --- |
 | `campaign.json` | originCity 是认定起点，overnights 和 checkpoints 是旅行参与范围，rateCents 是单名合格游客奖励 |
-| `booking.json` | travelerKey 是非个人信息的可关联标识，sponsor 是送客方，groupNo 是送客凭证 |
+| `booking.json` | travelerKey 是非个人信息的可关联标识，sponsor 是送客方，groupNo 是送客凭证。confirmedAt 是平台报备受理时间，consent 引用游客同意凭据。 |
 | `visit.json` | place 与 occurredAt 表示真实发生的抵达或入住，corrects 是旅宿/合作方的更正引用 |
-| `refund.json` | settleRef 为财政实拨记录，reasons 中列出临时悬置的资格份额 |
+| `refund.json` | settleRef 为财政实拨记录，reasons 中列出临时悬置的资格份额。state 是财政记录上的拨款或核查状态，booking 引到获批报备。 |
+| `consent.json` | agreedAt 是游客的同意发生时间，sponsor 和 campaign 界定其授权归属。 |

@@ -34,5 +34,17 @@
     "endDay": "2026-12-13",
     "consent": "CX-11",
     "originCity": "南区"
+  },
+  {
+    "id": "BA4",
+    "campaign": "CA-3",
+    "travelerKey": "per-syn7",
+    "sponsor": "agency-12",
+    "groupNo": "G30",
+    "confirmedAt": "2026-12-04T11:00:00+08:00",
+    "startDay": "2026-12-06",
+    "endDay": "2026-12-07",
+    "consent": "CX-12",
+    "originCity": "北区"
   }
 ]

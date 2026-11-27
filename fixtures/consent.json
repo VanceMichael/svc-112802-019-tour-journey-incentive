@@ -1,0 +1,30 @@
+[
+  {
+    "id": "CX-7",
+    "travelerKey": "per-syn7",
+    "sponsor": "agency-11",
+    "campaign": "CA-1",
+    "agreedAt": "2026-12-04T08:00:00+08:00"
+  },
+  {
+    "id": "CX-9",
+    "travelerKey": "per-syn7",
+    "sponsor": "agency-12",
+    "campaign": "CA-1",
+    "agreedAt": "2026-12-04T09:00:00+08:00"
+  },
+  {
+    "id": "CX-11",
+    "travelerKey": "per-syn7",
+    "sponsor": "agency-12",
+    "campaign": "CA-2",
+    "agreedAt": "2026-12-11T11:00:00+08:00"
+  },
+  {
+    "id": "CX-12",
+    "travelerKey": "per-syn7",
+    "sponsor": "agency-12",
+    "campaign": "CA-3",
+    "agreedAt": "2026-12-04T10:00:00+08:00"
+  }
+]

@@ -5,7 +5,10 @@
     "campaign": "CA-1",
     "groupNo": "G20",
     "confirmedCents": 24000,
-    "reasons": []
+    "reasons": [],
+    "state": "已拨",
+    "travelerKey": "per-syn7",
+    "booking": "BA1"
   },
   {
     "id": "ST-8",
@@ -15,6 +18,9 @@
     "confirmedCents": 0,
     "reasons": [
       "待核查实际旅宿"
-    ]
+    ],
+    "state": "核查中",
+    "travelerKey": "per-syn7",
+    "booking": "BA1"
   }
 ]
